@@ -11,6 +11,7 @@ Obecny stan dokumentacji:
 - [Use-cases](docs/use-cases)
 - [Diagram klas](docs/diagramKlas.md)
 - [Diagram stanów](docs/diagramStanow.md)
+- [Diagram sekwencji](docs/diagramSekwencji.md)
 
 ## Struktura
 
@@ -24,6 +25,7 @@ iocado/
 |   |   └── use-cases.md
 |   |   └── ...
 |   └── diagramKlas.md
+|   └── diagramSekwencji.md
 |   └── diagramStanow.md
 |   └── vision.md
 |   └── ...
