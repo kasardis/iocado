@@ -46,6 +46,8 @@ deactivate SearchEngine
 @enduml
 ```
 
+![Diagram sekwencji](./diagramSekwencji.png)
+
 ## Decyzje projektowe
 
 ### Rozdzielenie katalogu przepisów i bazy danych użytkowników
